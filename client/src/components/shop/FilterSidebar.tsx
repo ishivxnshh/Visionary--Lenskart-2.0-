@@ -11,7 +11,7 @@ const MATERIALS = ["Titanium", "Acetate", "Metal", "Mixed"];
 const LENS_TYPES = ["Clear", "Blue Light", "Tinted", "Polarized"];
 const FACE_SHAPES = ["Oval", "Square", "Round", "Heart", "Diamond"];
 
-export default function FilterSidebar({ onFilterChange }: FilterSidebarProps) {
+export default function FilterSidebar({ onFilterChange: _onFilterChange }: FilterSidebarProps) {
   const [selectedShapes, setSelectedShapes] = useState<string[]>([]);
   const [selectedMaterials, setSelectedMaterials] = useState<string[]>([]);
   const [selectedLens, setSelectedLens] = useState<string[]>([]);

@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { MOCK_ORDERS } from "@/lib/mock-data";
 
 const TRACKING_STEPS = [

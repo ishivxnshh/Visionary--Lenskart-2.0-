@@ -24,6 +24,7 @@ export default function CheckoutPage() {
     nameOnCard: "",
   });
   const [orderPlaced, setOrderPlaced] = useState(false);
+  const [orderId] = useState(() => Math.floor(Math.random() * 9000) + 1000);
 
   const update = (field: string, value: string) =>
     setForm((f) => ({ ...f, [field]: value }));
@@ -46,7 +47,7 @@ export default function CheckoutPage() {
             Your Visionary frames are being prepared. You&apos;ll receive a tracking email within 24 hours.
           </p>
           <p className="text-[14px] text-[#8bd6b6] font-semibold mb-8">
-            Order #VIS-2024-{Math.floor(Math.random() * 9000) + 1000}
+            Order #VIS-2024-{orderId}
           </p>
           <div className="flex gap-4">
             <Link href="/orders" className="flex-1 py-3 border border-[#3f4944] rounded-xl text-[14px] font-semibold text-center hover:bg-white/5 transition-all">
